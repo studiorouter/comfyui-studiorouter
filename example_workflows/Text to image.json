@@ -1,0 +1,241 @@
+{
+  "id": "47b53a36-6175-4de1-abb5-0120451c1e0e",
+  "revision": 0,
+  "last_node_id": 2,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "StudioRouterImage",
+      "pos": [
+        0,
+        0
+      ],
+      "size": [
+        400,
+        432
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "StudioRouterImage"
+      },
+      "inputs": [
+        {
+          "localized_name": "prompt",
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "task",
+          "name": "task",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "task"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "model",
+          "name": "task.model",
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "task.model"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "resolution",
+          "name": "task.model.resolution",
+          "type": "COMBO",
+          "widget": {
+            "name": "task.model.resolution"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "aspect_ratio",
+          "name": "task.model.aspect_ratio",
+          "type": "COMBO",
+          "widget": {
+            "name": "task.model.aspect_ratio"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "transparent_background",
+          "name": "task.model.transparent_background",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "task.model.transparent_background"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "web_search",
+          "name": "task.model.web_search",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "task.model.web_search"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "image_search",
+          "name": "task.model.image_search",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "task.model.image_search"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "provider",
+          "name": "task.model.provider",
+          "type": "COMBO",
+          "widget": {
+            "name": "task.model.provider"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "seed",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "max_estimate_usd",
+          "name": "max_estimate_usd",
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "max_estimate_usd"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "image",
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            1
+          ]
+        },
+        {
+          "localized_name": "info",
+          "name": "info",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "A red kite climbs into the wind over a quiet beach at sunset, wide shot, soft golden light",
+        "text to image",
+        "nano-banana-3",
+        "1k",
+        "16:9",
+        false,
+        false,
+        false,
+        "cheapest",
+        0,
+        "fixed",
+        0
+      ],
+      "widgets_values_named": {
+        "prompt": "A red kite climbs into the wind over a quiet beach at sunset, wide shot, soft golden light",
+        "task": "text to image",
+        "task.model": "nano-banana-3",
+        "task.model.resolution": "1k",
+        "task.model.aspect_ratio": "16:9",
+        "task.model.transparent_background": false,
+        "task.model.web_search": false,
+        "task.model.image_search": false,
+        "task.model.provider": "cheapest",
+        "seed": 0,
+        "control_after_generate": "fixed",
+        "max_estimate_usd": 0
+      }
+    },
+    {
+      "id": 2,
+      "type": "SaveImage",
+      "pos": [
+        460,
+        0
+      ],
+      "size": [
+        330,
+        318
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {},
+      "inputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 1
+        },
+        {
+          "localized_name": "filename_prefix",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "studiorouter"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "studiorouter"
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1,
+      "offset": [
+        40,
+        90
+      ]
+    }
+  },
+  "version": 0.4
+}

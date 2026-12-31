@@ -1,0 +1,19 @@
+[project]
+name = "studiorouter"
+description = "Make and edit video, images and audio with Seedance, Muse, Wan, GPT Image, Nano Banana, Seed Audio and more through one API key. No subscription, no GPU needed."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/studiorouter/comfyui-studiorouter"
+Documentation = "https://github.com/studiorouter/comfyui-studiorouter#readme"
+"Bug Tracker" = "https://github.com/studiorouter/comfyui-studiorouter/issues"
+
+[tool.comfy]
+PublisherId = "studiorouter"
+DisplayName = "Studio Router"
+Icon = "https://raw.githubusercontent.com/studiorouter/comfyui-studiorouter/main/icon.png"
+requires-comfyui = ">=0.20.0"
